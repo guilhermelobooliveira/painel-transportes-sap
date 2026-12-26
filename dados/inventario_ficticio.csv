@@ -1,0 +1,6 @@
+request_id,description,owner,source_system,target_system,import_status,imported_at,return_code,sequence
+DEVK900101,Atualização de tabela de parâmetros,usuario.demo,DEV,QAS,imported,2026-01-12T09:10:00-03:00,0,100
+DEVK900102,Ajuste de validação,usuario.demo,DEV,QAS,imported,2026-01-12T09:35:00-03:00,4,110
+DEVK900103,Correção dependente fictícia,usuario.demo,DEV,QAS,imported,2026-01-12T09:20:00-03:00,0,120
+DEVK900101,Reimportação demonstrativa,usuario.demo,DEV,QAS,imported,2026-01-12T10:00:00-03:00,0,100
+DEVK900104,Request ainda na fila,usuario.demo,DEV,QAS,pending,,,130
